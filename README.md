@@ -150,9 +150,9 @@ Most heavy loops are inside `fft_mod`, `hamiltonian_mod`, and `propagation_mod`.
 ## 7. Limitations / TODO
 
 - Berry curvature currently uses a simple tolerance to avoid divisions by zero. A more robust gauge-invariant discretization (e.g., Fukui plaquette) would remove the heuristic.
-- `fft_mod` has an O(n²) fallback for large prime factors; for production, you may want to link to FFTW.
+- `fft_mod` has an O(n²) fallback for large prime factors; for production, linking to FFTW would be ideal.
 - No checkpoint/restart yet.
-- Plotting scripts are not included; use your favorite tool with the CSV files.
+- Plotting scripts are not included; use your favorite tool with the CSV files ;)
 
 ## 8. Quick Plotting Example (Python)
 
