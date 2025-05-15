@@ -1,9 +1,9 @@
-# CTQC-Fortran – 2-State Continuous-Time Quantum-Chemistry Wave-Packet Solver
+# A Continuous-Time Quantum-Chemistry Wave-Packet Solver
 -------------------------------------------------------------------------
-#Author: Spondon Sarma
+@Author: Spondon Sarma
 
 
-This repository is a **Fortran 2008 re-implementation** of the Python implantation of the Crank-Nicolson propagation scheme to solve any n-dimensional Hamiltonian in a time dependent way.  
+This repository is a **Fortran 2008 re-implementation** of the Python implantation of the Crank-Nicolson propagation scheme to solve any n-dimensional Hamiltonian in a time dependent schema.  
 
 This particular implementation solves 2-state non-adiabatic quantum dynamics on a 2-D grid described by the  Y. Wu et. al. (2020) model
 split-operator propagator, computes observables (population, flux),
@@ -72,7 +72,7 @@ nvfortran, etc.
 Clean
 
 make clean
-
+```
 3. Running
 
 ./ctqc_sim
