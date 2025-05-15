@@ -1,0 +1,7 @@
+*.o
+ctqc_sim
+# module interface files (ifort / gfortran)
+*.mod
+*.[Mm]OD
+# generated Output directory
+Output/
