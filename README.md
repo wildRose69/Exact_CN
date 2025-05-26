@@ -108,9 +108,6 @@ The current custom FFT implementation in `fft_custom_module.f90` is a basic radi
 
 If `nx_param` or `ny_param` are not powers of 2, the `fft_1d_iterative` subroutine will call `STOP` with an error message.
 
-To simulate with the current FFT:
-- You **MUST** change `nx_param` and `ny_param` in `constants_module.f90` to appropriate powers of 2. For example, if the original Python code used 5000x5000, you might choose 4096x4096 or 8192x8192. This will alter the grid resolution compared to the original script.
-
 For production runs or if exact non-power-of-2 dimensions are critical:
 - Consider replacing the custom FFT with a more robust library like FFTW (Fastest Fourier Transform in the West). This would involve modifying `fft_custom_module.f90` to interface with FFTW and updating the Makefile to link against the FFTW library.
 
